@@ -9,6 +9,12 @@ Aplicación web en español para organizar palés en un remolque de 13 × 2,40 m
 
 Cada navegador empieza con sus propios datos. Las cargas, fotos y contactos se guardan en el navegador. Evita subir copias de seguridad reales al repositorio.
 
+## Ejemplo de plano de carga
+
+Plano exportado por la aplicación con 20 palés de ejemplo. Los colores distinguen los destinos y la diagonal señala los palés apilados.
+
+![Plano de ejemplo con palés por destino, resumen y cinco metros libres](docs/plano-de-carga.webp)
+
 ## Arrancar en el ordenador
 
 Necesitas Node.js con npm y Python 3. Abre una terminal en la carpeta del proyecto:
